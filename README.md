@@ -1,3 +1,5 @@
+
+
 # data-warehouse-project
 
 # 说明
@@ -27,6 +29,7 @@
 
 ```
 git clone https://github.com/Baokker/data-warehouse-project.git # clone
+cd data-warehouse-project # 进入项目目录
 git submodule init # 初始化（一次即可）
 git submodule update # 更新
 ```
